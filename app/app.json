@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Memora",
+    "slug": "memora-app",
+    "scheme": "memora",
+    "version": "1.0.0",
+    "platforms": [
+      "android"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.memora.journal",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f0512b53-ea77-42af-961a-b19fe197c06f"
+      }
+    },
+    "owner": "sreelakshmii-as-org"
+  }
+}
